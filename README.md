@@ -232,11 +232,11 @@ every other flat-file CMS treated security as an afterthought.
 
 ### Recent Activity
 
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`9d4817d`](https://github.com/AfterPacket/pow-shield-wp/commit/9d4817d3ba522d6b7baf5336188c31df04e600cd)) `14 hours ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`6ac1ab9`](https://github.com/AfterPacket/pow-shield-wp/commit/6ac1ab90b767b7970bded08a7f7cc687a77a6669)) `16 hours ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`81285bd`](https://github.com/AfterPacket/pow-shield-php/commit/81285bd806ecafba50ef9b6f91967434c2d7e938)) `15 hours ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`62b7438`](https://github.com/AfterPacket/pow-shield-wp/commit/62b7438bdb8167cbe9e038f62dadd04e3c45224e)) `16 hours ago`
 ⬆️ Pushed to [`output`](https://github.com/AfterPacket/AfterPacket/tree/output) in **[AfterPacket/AfterPacket](https://github.com/AfterPacket/AfterPacket)** ([`2ebc58d`](https://github.com/AfterPacket/AfterPacket/commit/2ebc58ddd20e7251b869fbbcdee147f40ec4af8e)) `2 days ago`
-⬆️ Pushed to [`output`](https://github.com/AfterPacket/AfterPacket/tree/output) in **[AfterPacket/AfterPacket](https://github.com/AfterPacket/AfterPacket)** ([`9bf7a59`](https://github.com/AfterPacket/AfterPacket/commit/9bf7a59a9eac6dfd8f4f93b9df0ef75b30e93288)) `3 days ago`
-⬆️ Pushed to [`output`](https://github.com/AfterPacket/AfterPacket/tree/output) in **[AfterPacket/AfterPacket](https://github.com/AfterPacket/AfterPacket)** ([`933dd2c`](https://github.com/AfterPacket/AfterPacket/commit/933dd2cb5387978e9725b8e58a2e534e831be8a1)) `5 days ago`
-⬆️ Pushed to [`output`](https://github.com/AfterPacket/AfterPacket/tree/output) in **[AfterPacket/AfterPacket](https://github.com/AfterPacket/AfterPacket)** ([`6a034bd`](https://github.com/AfterPacket/AfterPacket/commit/6a034bdcb526a79676df97822d7119fd2264f41f)) `6 days ago`
-🔀 Merged PR [#1](https://github.com/AfterPacket/war-room/pull/1) in **[AfterPacket/war-room](https://github.com/AfterPacket/war-room)** `8 days ago`
 
 ### Coding Time
 
