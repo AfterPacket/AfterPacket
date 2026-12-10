@@ -232,11 +232,11 @@ every other flat-file CMS treated security as an afterthought.
 
 ### Recent Activity
 
-⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`677de10`](https://github.com/AfterPacket/pow-shield-php/commit/677de10f324f838780b337d685ef4700c80e4232)) `a day ago`
-⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`f364173`](https://github.com/AfterPacket/pow-shield-php/commit/f36417314e738694398c5a474b20a858a7f9562e)) `a day ago`
-⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`fb9d1e4`](https://github.com/AfterPacket/pow-shield-wp/commit/fb9d1e4f46166ee26ad513149d2c72675516f0cf)) `a day ago`
-🌿 Created branch [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** `a day ago`
-⬆️ Pushed to [`output`](https://github.com/AfterPacket/AfterPacket/tree/output) in **[AfterPacket/AfterPacket](https://github.com/AfterPacket/AfterPacket)** ([`dee3499`](https://github.com/AfterPacket/AfterPacket/commit/dee34995900bd639b9b477e9e3ad04da9c0d5499)) `2 days ago`
+⬆️ Pushed to [`main`](https://github.com/AfterPacket/pow-shield-wp/tree/main) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`2d8cca3`](https://github.com/AfterPacket/pow-shield-wp/commit/2d8cca336897cf4ce821d75097e328876077d54c)) `20 hours ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`4ae33f7`](https://github.com/AfterPacket/pow-shield-php/commit/4ae33f762158126f3bb5ce6657645290551967b1)) `2 days ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`677de10`](https://github.com/AfterPacket/pow-shield-php/commit/677de10f324f838780b337d685ef4700c80e4232)) `2 days ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`f364173`](https://github.com/AfterPacket/pow-shield-php/commit/f36417314e738694398c5a474b20a858a7f9562e)) `2 days ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`fb9d1e4`](https://github.com/AfterPacket/pow-shield-wp/commit/fb9d1e4f46166ee26ad513149d2c72675516f0cf)) `2 days ago`
 
 ### Coding Time
 
