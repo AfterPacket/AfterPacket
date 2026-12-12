@@ -232,11 +232,11 @@ every other flat-file CMS treated security as an afterthought.
 
 ### Recent Activity
 
-⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-wp/tree/dev) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`2d8cca3`](https://github.com/AfterPacket/pow-shield-wp/commit/2d8cca336897cf4ce821d75097e328876077d54c)) `a day ago`
-⬆️ Pushed to [`main`](https://github.com/AfterPacket/pow-shield-wp/tree/main) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`8dbfdb0`](https://github.com/AfterPacket/pow-shield-wp/commit/8dbfdb045c11d1392e447d232fdb02c464cc6503)) `21 hours ago`
-⬆️ Pushed to [`main`](https://github.com/AfterPacket/pow-shield-php/tree/main) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`6aac356`](https://github.com/AfterPacket/pow-shield-php/commit/6aac356163c98483bd18562c9ab8565621cc6bf8)) `21 hours ago`
-⬆️ Pushed to [`main`](https://github.com/AfterPacket/pow-shield-php/tree/main) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`d42848b`](https://github.com/AfterPacket/pow-shield-php/commit/d42848b8e88728179932d101f75f6b08d0f37af3)) `a day ago`
-⬆️ Pushed to [`main`](https://github.com/AfterPacket/pow-shield-wp/tree/main) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`2e7f8aa`](https://github.com/AfterPacket/pow-shield-wp/commit/2e7f8aa9909903b307e5e66a86e3bd40ae362a7a)) `a day ago`
+⬆️ Pushed to [`main`](https://github.com/AfterPacket/pow-shield-wp/tree/main) in **[AfterPacket/pow-shield-wp](https://github.com/AfterPacket/pow-shield-wp)** ([`ebf2ac7`](https://github.com/AfterPacket/pow-shield-wp/commit/ebf2ac75a4a748767b7f979bbb46c6a0312d702a)) `2 days ago`
+⬆️ Pushed to [`dev`](https://github.com/AfterPacket/pow-shield-php/tree/dev) in **[AfterPacket/pow-shield-php](https://github.com/AfterPacket/pow-shield-php)** ([`6aac356`](https://github.com/AfterPacket/pow-shield-php/commit/6aac356163c98483bd18562c9ab8565621cc6bf8)) `2 days ago`
+⬆️ Pushed to [`output`](https://github.com/AfterPacket/AfterPacket/tree/output) in **[AfterPacket/AfterPacket](https://github.com/AfterPacket/AfterPacket)** ([`fba4ff9`](https://github.com/AfterPacket/AfterPacket/commit/fba4ff9908b9bd7918dc7a40bee13af53ba2c5de)) `2 days ago`
+🔀 Merged PR [#3](https://github.com/AfterPacket/drosera-threat-intel/pull/3) in **[AfterPacket/drosera-threat-intel](https://github.com/AfterPacket/drosera-threat-intel)** `9 hours ago`
+❗ Closed issue [#2](https://github.com/AfterPacket/drosera-threat-intel/issues/2) — _False positive: $d5 "glibc.malloc.top" matches glibc's tunable names_ in **[AfterPacket/drosera-threat-intel](https://github.com/AfterPacket/drosera-threat-intel)** `9 hours ago`
 
 ### Coding Time
 
