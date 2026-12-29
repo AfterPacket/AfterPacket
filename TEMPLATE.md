@@ -1,12 +1,13 @@
 <!-- ========================================================= -->
 <!-- AFTERPACKET PROFILE                                       -->
+<!-- Edit TEMPLATE.md, not README.md. README is generated.     -->
 <!-- ========================================================= -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0D1117,20:161B22,40:1F6FEB,70:58A6FF,100:79C0FF&text=AFTERPACKET&fontColor=FFFFFF&fontSize=70&fontAlignY=38&desc=Open%20source%20security%20tools%20for%20defenders.&fontFamily=Verdana" alt="AfterPacket banner"/>
+<img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/bog.gif" width="100%" alt="Pixel art: a wild bot walks up to a sundew plant and tries admin/admin. It works. The plant grabs it. The bot is now evidence."/>
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Deception+Engineering;Threat+Intelligence;Attack+Simulation;Internet+Outage+Monitoring" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=I+build+honeypots+that+lie+convincingly.;Bots+do+math+here.+Humans+don%27t+do+CAPTCHAs.;I+break+chatbots+on+purpose.;I+watch+the+internet+fall+over.;I+gave+an+AI+god+mode+in+Pok%C3%A9mon." alt="Things I do, typed out one at a time"/>
 </p>
 
 <p align="center">
@@ -19,165 +20,245 @@
 
 ## Whoami
 
-I got my handle at DefCon 25  August 2017, first time there, didn't have an
-official name beyond a gaming tag, and a name generator spat out "AfterPacket."
+I got my handle at DEF CON 25 in 2017. It was my first time there, I didn't have
+an official name beyond a gaming tag, and a name generator spat out "AfterPacket."
 It stuck. Everything since has been under that banner.
 
-I build open-source tools for defenders who'd rather **understand** attackers
-than just block them. That means honeypots that lie convincingly, proof-of-work
-systems that don't need CAPTCHAs, red-team platforms that break LLMs on
-purpose, and internet-scale monitoring that watches when the wires go dark.
+I build tools for defenders who'd rather **understand** attackers than just block
+them: honeypots that lie, proof-of-work gates instead of CAPTCHAs, a platform
+that breaks LLMs on purpose, and a monitor that watches when the wires go dark.
 
-I don't trust third-party services with my data  so I self-host everything,
-document it, and ship it open source. If you can't read the code, you can't
-trust the defense.
-
----
-
-## Carnivorous Plants
-
-My honeypot framework is named after carnivorous plants. Each one traps
-attackers differently  that's not a metaphor, it's the design spec.
-
-### Drosera — the sundew
-
-<a href="https://github.com/AfterPacket/Drosera">
-<img src="https://opengraph.githubassets.com/3cff993722e70e6d2779adf30105d3b52e0d9d2ec0b2018f8dadf5699627a2af/AfterPacket/Drosera" width="100%" alt="Drosera"/>
-</a>
-
-[![Stars](https://img.shields.io/github/stars/AfterPacket/Drosera?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/Drosera/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/Drosera?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/Drosera)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/Drosera?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/Drosera/commits)
-
-Multi-protocol deception. Impersonates real services, tarpits the attacker,
-records every byte, and turns those bytes into threat intelligence. Sundews
-trap by adhesion — you stick to it, and the longer you struggle the more it
-learns about you.
-
-### Utricularia — the bladderwort
-
-<a href="https://github.com/AfterPacket/Utricularia">
-<img src="https://opengraph.githubassets.com/67489ad697819060119105aa46caa5d32a5ad2a8c4c52c5241f636de48b14671/AfterPacket/Utricularia" width="100%" alt="Utricularia"/>
-</a>
-
-[![Stars](https://img.shields.io/github/stars/AfterPacket/Utricularia?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/Utricularia/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/Utricularia?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/Utricularia)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/Utricularia?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/Utricularia/commits)
-
-ICS/SCADA honeypot. Presents a Schneider Modicon PLC over Modbus/TCP and
-EtherNet/IP. Behind it: a simulated pump station, a tiered loot chain that
-rewards deep exploration, per-address scoring, tarpitting, and an SSH-tunneled
-dashboard so you can watch the attackers in real time. Bladderworts trap by
-suction — one wrong probe and you're inside with no way back out.
+I don't trust third-party services with my data, so I self-host everything,
+document it, and publish the source. If you can't read the code, you can't trust
+the defense.
 
 ---
 
-## What the Sundew Catches
+## You found an open port
 
-### Drosera Threat Intel
+It's 3 a.m. Port 22 is open. Nobody's watching, as far as you know.
 
-[![Stars](https://img.shields.io/github/stars/AfterPacket/drosera-threat-intel?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/drosera-threat-intel/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/drosera-threat-intel?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/drosera-threat-intel/commits)
-[![TLP](https://img.shields.io/badge/TLP-WHITE-FFFFFF?style=flat-square&labelColor=161B22)](https://github.com/AfterPacket/drosera-threat-intel)
-<!--TIMESTAMP:{"mode": "relative", "badge": true, "label": "Last Intel Push", "color": "1F6FEB"}-->
+**What do you do?** *(click one)*
 
-Every capture from the Drosera honeypot gets a full writeup: YARA rule,
-Suricata rules, IOC feed, firewall block entries, and a report explaining
-**why each indicator is in and why each candidate was left out.** I don't
-ship signatures that would false-positive across a real estate. Shared CDN
-ranges never make the feed.
+<details>
+<summary><b>Try <code>admin / admin</code></b></summary>
+<br>
 
-**Master blocklist** — newline-delimited IPs and domains, safe to `curl` on
-https://raw.githubusercontent.com/AfterPacket/drosera-threat-intel/main/blocklist.txt
+It works. It always works. **That should worry you.**
+
+There's a nice little company website, a few believable users, and a config file
+with a database password just lying there. Lucky you.
+
+<details>
+<summary><b>Download the big backup file</b></summary>
+<br>
+
+It says 10 MB. It's arriving at about 3 KB per second. You'll be here for an hour.
+
+You are now standing in **[Drosera](https://github.com/AfterPacket/Drosera)**. Every key you pressed was
+recorded, and the session is being turned into a video.
+
+<details>
+<summary><b>Keep poking until it bans you</b></summary>
+<br>
+
+You get one last redirect on the way out.
+
+It's a rickroll. That's a real feature. If you came in over SSH, you get it in
+ASCII art.
+
+🏁 **Ending: Evidence**
+
+</details>
+</details>
+</details>
+
+<details>
+<summary><b>Forget SSH. There's a water pump on port 502</b></summary>
+<br>
+
+A real industrial controller, right there on the internet. You tell it to flip a
+switch.
+
+It says yes. Nothing moves, because there is no pump. There's just
+**[Utricularia](https://github.com/AfterPacket/Utricularia)**, a pretend pumping station, and it has started
+keeping score.
+
+<details>
+<summary><b>Dig deeper for passwords</b></summary>
+<br>
+
+You find some, four layers down. They were planted there. Nobody else in the
+world has them, so if they ever turn up, I'll know where they came from.
+
+🏁 **Ending: Bait taken**
+
+</details>
+</details>
+
+<details>
+<summary><b>Send ten thousand bots at the website</b></summary>
+<br>
+
+Each one is handed a math problem. The more suspicious it looks, the harder the
+math gets.
+
+Congratulations, you're now paying for a lot of electricity.
+**[Pow-Shield](https://github.com/AfterPacket/pow-shield-php)** thanks you for your work.
+
+🏁 **Ending: Homework**
+
+</details>
+
+<details>
+<summary><b>Close the laptop and go outside</b></summary>
+<br>
+
+Best opsec anyone's shown all week.
+
+🏆 **Ending: You win**
+
+</details>
 
 ---
 
-## Other Projects
+## The bog
 
-### Vexor — LLM red-team platform
+My honeypots are named after carnivorous plants, and each one traps attackers
+differently. That's not a metaphor, it's the design spec.
 
-<a href="https://github.com/AfterPacket/vexor">
-<img src="https://opengraph.githubassets.com/5d6dfbf0d4a301bc1f6e5f0ef3ee2549fb2b4bd8f2e155a6ffd4366290484254/AfterPacket/vexor" width="100%" alt="Vexor"/>
+| | <a href="https://github.com/AfterPacket/Drosera"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/drosera.gif" width="144" alt="Drosera, a smiling sundew with sticky red leaves"/></a><br>[Drosera](https://github.com/AfterPacket/Drosera)<br>*the sundew* | <a href="https://github.com/AfterPacket/Utricularia"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/utricularia.gif" width="144" alt="Utricularia, a round underwater bladderwort eating a small bot"/></a><br>[Utricularia](https://github.com/AfterPacket/Utricularia)<br>*the bladderwort* |
+|---|:---:|:---:|
+| **Looks like** | A small business with bad passwords | A water pump controller somebody left online |
+| **Actually is** | Seven fake services and a lot of glue | A simulated pumping station with nothing attached |
+| **Diet** | Password guessers, scanners, worms | People who touch industrial controls that aren't theirs |
+| **Signature move** | A 10 MB file at 3 KB per second | Four layers of loot, with fake passwords at the bottom |
+| **Parting gift** | A rickroll | A score that remembers you next time |
+| **The real plant** | Its glue looks exactly like morning dew | Snaps shut in about half a millisecond |
+
+---
+
+## Today's menu
+
+Real malware that flew into Drosera. Every name links to the full writeup.
+
+| Specimen | What it does | Tasting notes |
+|---|---|---|
+| [MIRAI_OHSHIT](https://github.com/AfterPacket/drosera-threat-intel/blob/main/reports/MIRAI_OHSHIT_analysis_8b1a2fb6.md) | Tries 15 kinds of processor until one runs | Saves itself in a file called `WTF`. My reaction too |
+| [PERLBOT_SHELLBOT](https://github.com/AfterPacket/drosera-threat-intel/blob/main/reports/PERLBOT_SHELLBOT_analysis_03a4f492.md) | A Perl bot that takes orders over IRC | Aged like it's 2004. Its twin differs by one line, and VirusTotal had never seen it |
+| [BOTKILL_PROCWIPE](https://github.com/AfterPacket/drosera-threat-intel/blob/main/reports/BOTKILL_PROCWIPE_analysis_41d9a2a0.md) | Breaks in, then evicts the other malware | One of the two arrived broken and couldn't run |
+| [GSOCKET_SSHIT](https://github.com/AfterPacket/drosera-threat-intel/blob/main/reports/GSOCKET_SSHIT_analysis_22585585.md) | Hides in five places and tells its owner if you remove it | Clingy |
+
+**Takeout:** a blocklist of the kitchens, safe to `curl` on a schedule. Shared CDN
+ranges never make the list.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/AfterPacket/drosera-threat-intel/main/blocklist.txt
+```
+
+Full kitchen: **[drosera-threat-intel](https://github.com/AfterPacket/drosera-threat-intel)** (TLP:WHITE).
+
+---
+
+## Newest arrival: Maria
+
+<a href="https://github.com/AfterPacket/maria-pokemon-agent">
+<img src="https://raw.githubusercontent.com/AfterPacket/maria-pokemon-agent/main/docs/images/banner.png" width="100%" alt="Maria standing in six strips of Pokémon Crystal, each in a different color"/>
 </a>
 
-[![Stars](https://img.shields.io/github/stars/AfterPacket/vexor?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/vexor/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/vexor?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/vexor)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/vexor?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/vexor/commits)
+> "These walls are made of numbers. Let me poke one."
 
-Full OWASP GenAI Top 10 red-teaming. Multi-provider, automated jailbreak
-testing, mutation engines, PromptFoo imports, synthetic attack generation. If
-your model has a weakness, Vexor will find it before someone else does.
+**[Maria](https://github.com/AfterPacket/maria-pokemon-agent)** is an AI that plays Pokémon and hacks it while
+it runs. She rewrites the game's memory live, talks out loud, and listens through
+my microphone. As far as she knows, I'm a voice from the sky.
 
-### Pow-Shield — proof-of-work, no CAPTCHA
+Her goal is to become Champion by any means necessary, and she's done it in Red,
+Blue, Gold and Crystal. In Red she flipped one byte so the final battle counted as
+a wild encounter, then caught her rival's Pokémon to win. She has also set a
+mountain on fire.
 
-<a href="https://github.com/AfterPacket/pow-shield-php">
-<img src="https://opengraph.githubassets.com/8fc5a474362bb53727c63c47d911e3d0c74791e77d96897dabf1290df0486e75/AfterPacket/pow-shield-php" width="100%" alt="Pow-Shield"/>
-</a>
+**[Read the full story](https://blog.lassiter.eu/i-gave-an-ai-god-mode-in-pokemon-she-became-champion-five-times/)**
+or bring your own ROM and prompt and [build your own](https://github.com/AfterPacket/maria-pokemon-agent#setup).
 
-[![Stars](https://img.shields.io/github/stars/AfterPacket/pow-shield-php?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/pow-shield-php/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/pow-shield-php?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/pow-shield-php)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/pow-shield-php?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/pow-shield-php/commits)
+---
 
-Adaptive SHA-256 puzzles for PHP and WordPress. No CAPTCHA, no JS
-fingerprinting, no third-party services. Bots solve math; humans never see
-anything. That's the whole pitch.
+## The rest of the party
 
-### partially.online — internet outage monitoring
+<table>
+<tr>
+<td width="120" align="center"><a href="https://github.com/AfterPacket/maria-pokemon-agent"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/maria.gif" width="96" alt="Maria sprite"/></a></td>
+<td>
 
-<a href="https://github.com/AfterPacket/partially.online">
-<img src="https://opengraph.githubassets.com/df2f314c34694a94e1ff950ab42adebf6496964a8e7e608a75197663e0a4c7d9/AfterPacket/partially.online" width="100%" alt="partially.online"/>
-</a>
+**[Maria](https://github.com/AfterPacket/maria-pokemon-agent)** · *the chaos mage*<br>
+Plays Pokémon. Cheats at Pokémon. Believes I am the sky.<br><br><img src="https://img.shields.io/github/stars/AfterPacket/maria-pokemon-agent?style=flat-square&color=1F6FEB&labelColor=161B22" alt="Stars"/> <img src="https://img.shields.io/github/last-commit/AfterPacket/maria-pokemon-agent?style=flat-square&color=79C0FF&labelColor=161B22" alt="Last commit"/>
 
-[![Stars](https://img.shields.io/github/stars/AfterPacket/partially.online?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/partially.online/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/partially.online?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/partially.online)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/partially.online?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/partially.online/commits)
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/AfterPacket/vexor"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/vexor.gif" width="96" alt="Vexor sprite"/></a></td>
+<td>
 
-Aggregates IODA, GDELT, Cloudflare Radar, and RIPE Atlas to watch the internet
-go dark in real time. Built for correlating outages against real-world events —
-because when a country drops off the map, the "why" matters more than the
-"what."
+**[Vexor](https://github.com/AfterPacket/vexor)** · *the interrogator*<br>
+Red-teams LLMs across the OWASP GenAI Top 10 with automated jailbreaks, mutation engines and PromptFoo imports. If your model can be talked into saying "ok", Vexor finds out before someone else does.<br><br><img src="https://img.shields.io/github/stars/AfterPacket/vexor?style=flat-square&color=1F6FEB&labelColor=161B22" alt="Stars"/> <img src="https://img.shields.io/github/last-commit/AfterPacket/vexor?style=flat-square&color=79C0FF&labelColor=161B22" alt="Last commit"/>
 
-### Social Hunt — OSINT platform
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/AfterPacket/pow-shield-php"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/pow-shield.gif" width="96" alt="Pow-Shield sprite"/></a></td>
+<td>
 
-<a href="https://github.com/AfterPacket/Social-Hunt">
-<img src="https://opengraph.githubassets.com/00874718520ae451e1eae59ddf94b37c54f2e64f6f2fab86bc5d681e98033a00/AfterPacket/Social-Hunt" width="100%" alt="Social Hunt"/>
-</a>
+**[Pow-Shield](https://github.com/AfterPacket/pow-shield-php)** · *the tank*<br>
+Adaptive SHA-256 puzzles for PHP and WordPress. No CAPTCHA, no tracking. Your browser does a little math and you are in. Nobody has to find the traffic lights.<br><br><img src="https://img.shields.io/github/stars/AfterPacket/pow-shield-php?style=flat-square&color=1F6FEB&labelColor=161B22" alt="Stars"/> <img src="https://img.shields.io/github/last-commit/AfterPacket/pow-shield-php?style=flat-square&color=79C0FF&labelColor=161B22" alt="Last commit"/>
 
-[![Stars](https://img.shields.io/github/stars/AfterPacket/Social-Hunt?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/Social-Hunt/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/Social-Hunt?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/Social-Hunt)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/Social-Hunt?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/Social-Hunt/commits)
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/AfterPacket/partially.online"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/partially-online.gif" width="96" alt="partially.online sprite"/></a></td>
+<td>
 
-Username enumeration, face correlation, breach intel, metadata extraction,
-multi-provider searching. Open source, self-hosted, no API keys required to
-start.
+**[partially.online](https://github.com/AfterPacket/partially.online)** · *the lookout*<br>
+Watches the internet go dark in real time, using IODA, OONI and Cloudflare Radar. When a country drops off the map, the "why" matters more than the "what". <a href="https://partially.online">See the live map</a>.<br><br><img src="https://img.shields.io/github/stars/AfterPacket/partially.online?style=flat-square&color=1F6FEB&labelColor=161B22" alt="Stars"/> <img src="https://img.shields.io/github/last-commit/AfterPacket/partially.online?style=flat-square&color=79C0FF&labelColor=161B22" alt="Last commit"/>
 
-### Secure Blog CMS — flat-file, security-first
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/AfterPacket/Social-Hunt"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/social-hunt.gif" width="96" alt="Social Hunt sprite"/></a></td>
+<td>
 
-<a href="https://github.com/AfterPacket/secure-blog-cms">
-<img src="https://opengraph.githubassets.com/722116ac73b51965d9145e6903a0b8a7f5ea829f80be216147cf8cf439bc5980/AfterPacket/secure-blog-cms" width="100%" alt="Secure Blog CMS"/>
-</a>
+**[Social Hunt](https://github.com/AfterPacket/Social-Hunt)** · *the ranger*<br>
+OSINT toolkit: usernames across hundreds of sites, breach lookups, reverse image search. Self-hosted, no API keys needed to start.<br><br><img src="https://img.shields.io/github/stars/AfterPacket/Social-Hunt?style=flat-square&color=1F6FEB&labelColor=161B22" alt="Stars"/> <img src="https://img.shields.io/github/last-commit/AfterPacket/Social-Hunt?style=flat-square&color=79C0FF&labelColor=161B22" alt="Last commit"/>
 
-[![Stars](https://img.shields.io/github/stars/AfterPacket/secure-blog-cms?style=flat-square&color=1F6FEB&labelColor=161B22)](https://github.com/AfterPacket/secure-blog-cms/stargazers)
-[![Language](https://img.shields.io/github/languages/top/AfterPacket/secure-blog-cms?style=flat-square&color=58A6FF&labelColor=161B22)](https://github.com/AfterPacket/secure-blog-cms)
-[![Last commit](https://img.shields.io/github/last-commit/AfterPacket/secure-blog-cms?style=flat-square&color=79C0FF&labelColor=161B22)](https://github.com/AfterPacket/secure-blog-cms/commits)
+</td>
+</tr>
+<tr>
+<td width="120" align="center"><a href="https://github.com/AfterPacket/secure-blog-cms"><img src="https://raw.githubusercontent.com/AfterPacket/AfterPacket/main/assets/secure-blog.gif" width="96" alt="Secure Blog CMS sprite"/></a></td>
+<td>
 
-No database. Argon2id sessions, CSP headers, 2FA, alerting. I wrote it because
-every other flat-file CMS treated security as an afterthought.
+**[Secure Blog CMS](https://github.com/AfterPacket/secure-blog-cms)** · *the scribe*<br>
+A blog with no database to steal. Argon2id, CSP headers, 2FA and alerting, because every other flat-file CMS treated security as an afterthought.<br><br><img src="https://img.shields.io/github/stars/AfterPacket/secure-blog-cms?style=flat-square&color=1F6FEB&labelColor=161B22" alt="Stars"/> <img src="https://img.shields.io/github/last-commit/AfterPacket/secure-blog-cms?style=flat-square&color=79C0FF&labelColor=161B22" alt="Last commit"/>
 
-### Smaller projects
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>Side quests</b></summary>
+<br>
 
 | Repo | What it does |
 | --- | --- |
-| War Room | Geopolitical intelligence dashboard |
-| CDN Origin Audit | Finds exposed origins behind CDNs |
+| [War Room](https://github.com/AfterPacket/War-Room) | Geopolitical intelligence dashboard |
+| [CDN Origin Audit](https://github.com/AfterPacket/cdn-origin-audit) | Finds exposed origins behind CDNs |
 | Network Tools | Packet analysis and debugging |
-| AI Security Labs | Prompt injection / jailbreak research notes |
-| Cryptography Experiments | Applied crypto — PoW, signed cookies, adaptive difficulty |
+| AI Security Labs | Prompt injection and jailbreak research notes |
+| Cryptography Experiments | Applied crypto: PoW, signed cookies, adaptive difficulty |
 | Web Security Utilities | Misc defensive tooling |
 
----
+</details>
 
-## Stack
+<details>
+<summary><b>Inventory</b> (the stack)</summary>
+<br>
 
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -202,9 +283,28 @@ every other flat-file CMS treated security as an afterthought.
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-C31E39?style=for-the-badge)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
 
+</details>
+
 ---
 
-## Activity
+## Quest log
+
+What I'm working on right now:
+
+- **Drosera v1.0** — getting the core platform to a stable release
+- **Utricularia protocol expansion** — adding DNP3 and S7comm so the PLC
+  deception covers more vendor ecosystems
+- **Attacker replay system** — record a session from one honeypot, replay it
+  against another to see if detection catches it
+- **Public REST API** for honeypot telemetry so other tools can pull feeds
+  programmatically
+- **AI-powered IOC enrichment** — correlating captures against threat feeds
+  without manual triage
+- **Internet censorship timeline** — a historical record, not just a live view
+
+---
+
+## Stats
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AfterPacket&theme=github-azure&hide_border=true&area=true&color=1F6FEB&line=58A6FF&point=79C0FF" alt="Activity Graph" width="100%"/>
@@ -215,8 +315,8 @@ every other flat-file CMS treated security as an afterthought.
 </p>
 
 <p align="center">
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=AfterPacket&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AfterPacket&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AfterPacket&theme=github_dark" alt="GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AfterPacket&theme=github_dark" alt="Top languages by repo"/>
 </p>
 
 <!-- The contribution snake eats through the graph above.
@@ -230,29 +330,9 @@ every other flat-file CMS treated security as an afterthought.
 </picture>
 </p>
 
-### Recent Activity
+### Recent activity
 
-<!--GITHUB_ACTIVITY:{"rows": 5, "style": "compact", "showDate": true}-->
-
-### Coding Time
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
----
-
-## What I'm working on right now
-
-- **Drosera v1.0** — getting the core platform to a stable release
-- **Utricularia protocol expansion** — adding DNP3 and S7comm so the PLC
-  deception covers more vendor ecosystems
-- **Attacker replay system** — record a session from one honeypot, replay it
-  against another to see if detection catches it
-- **Public REST API** for honeypot telemetry so other tools can pull feeds
-  programmatically
-- **AI-powered IOC enrichment** — correlating captures against threat feeds
-  without manual triage
-- **Internet censorship timeline** — a historical record, not just a live view
+<!--GITHUB_ACTIVITY:{"rows": 5, "style": "list", "showDate": true}-->
 
 ---
 
@@ -276,11 +356,13 @@ next LLM harder to jailbreak. That's the whole point.
 
 ## Contact
 
-> Banned from X — Elon's AI-driven support team doesn't thoroughly review issues before acting on them. For outreach, use email or Mastodon.
+**Humans:** email or Mastodon is the best way to reach me.<br>
+**Bots:** the door's open. That should worry you.
 
 <p align="center">
 <a href="https://github.com/AfterPacket"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://mastodon.social/@AfterPacket"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon"/></a>
+<a href="https://x.com/AfterPacket"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://mewe.com/afterpacket"><img src="https://img.shields.io/badge/MeWe-17377F?style=for-the-badge&logo=mewe&logoColor=white" alt="MeWe"/></a>
 <a href="mailto:AfterPacketTru@protonmail.com"><img src="https://img.shields.io/badge/ProtonMail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -293,7 +375,7 @@ next LLM harder to jailbreak. That's the whole point.
 ---
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,20:161B22,40:1F6FEB,70:58A6FF,100:79C0FF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,20:161B22,40:1F6FEB,70:58A6FF,100:79C0FF" width="100%" alt=""/>
 </p>
 
 <p align="center">
